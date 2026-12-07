@@ -4,8 +4,7 @@ Dokumentation, Befehlsübersicht und eigene Praxis-Setups zum 7-stündigen [free
 
 ## Inhaltsverzeichnis
 
-#1. ???
-#2. ???
+1. [Kapitel 1: Grundlagen & Architektur](./01-grundlagen-architektur.md)
 
 ## Mein Setup
 
