@@ -55,8 +55,14 @@
 * **Docker Daemon (`dockerd`):** Läuft im Hintergrund auf dem Host, baut Images, lädt sie herunter und erstellt/verwaltet Container.
 * **Docker Registry (z. B. Docker Hub):** Zentrales Lager für Images zum Herunterladen (`pull`) und Bereitstellen (`push`).
 
+### Wie Container intern gestartet werden (`dockerd` → `containerd` → `runC`)
+* **Client / CLI (`>_`):** Nimmt den Befehl entgegen und gibt ihn an den Docker Daemon (`dockerd`) weiter.
+* **`containerd`:** Verwaltet den gesamten Lebenszyklus von Containern, sowie Storage (Speicher) und Networking; lädt Images herunter (`pull`) und hoch (`push`).
+* **`runC` (OCI-Runtime):** Die unterste Komponente – erstellt und startet letztlich die eigentlichen Container auf dem Host-System.
+
 ## Kurzfassung auf einen Blick
 
 * **Warum Docker:** Pakete mit Code, Abhängigkeiten und Konfiguration laufen überall gleich, lassen sich leicht versionieren und vermeiden „Auf meinem Rechner geht’s“-Probleme.
 * **VMs vs. Container:** Virtuelle Maschinen bringen für jede Instanz ein eigenes komplettes Betriebssystem mit (schwerer, langsamer). Container teilen sich das Host-Betriebssystem (leichtgewichtig, schneller Start, bessere Portabilität).
 * **Kernprinzip:** Ein **Image** ist die feste Bauanleitung, ein **Container** die daraus gestartete, isolierte Laufzeitumgebung.
+* **Architektur im Zusammenspiel:** Der **Client** sendet Befehle an den Host, wo **Registry** (Images), **`dockerd`**, **`containerd`** und **`runC`** zusammenarbeiten, um Container bereitzustellen und auszuführen.
