@@ -48,6 +48,13 @@
 | **Image-Management** | Ineffizient | Effizient |
 | **Dev/Test/Prod & CI/CD** | Schlechte Dev/Test/Prod-Parität | Sehr gut geeignet für CI/CD |
 
+## Docker-Architektur
+
+* **Docker Client (Command CLI):** Schickt Befehle wie `docker pull`, `docker run` oder `docker build` an den Daemon.
+* **Host:** Der Rechner/Server, auf dem Docker läuft – inklusive **Daemon** (`dockerd`), lokal gespeicherten **Images** und laufenden **Containern**.
+* **Docker Daemon (`dockerd`):** Läuft im Hintergrund auf dem Host, baut Images, lädt sie herunter und erstellt/verwaltet Container.
+* **Docker Registry (z. B. Docker Hub):** Zentrales Lager für Images zum Herunterladen (`pull`) und Bereitstellen (`push`).
+
 ## Kurzfassung auf einen Blick
 
 * **Warum Docker:** Pakete mit Code, Abhängigkeiten und Konfiguration laufen überall gleich, lassen sich leicht versionieren und vermeiden „Auf meinem Rechner geht’s“-Probleme.
