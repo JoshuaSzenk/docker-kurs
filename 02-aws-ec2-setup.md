@@ -1,4 +1,4 @@
-## Kapitel 2: AWS EC2 Setup (Docker-Host)
+# Kapitel 2: AWS EC2 Setup (Docker-Host)
 
 ### 1. IAM-Rolle für Session Manager
 * **Rollenname:** `IAMDocker`
