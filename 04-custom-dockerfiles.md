@@ -121,7 +121,7 @@ RUN apt-get update && apt-get install -y \
   ```dockerfile
   LABEL Owner="DolfinED Academy Team <team@support.dolfined.com>"
 
-### Kurz-Zusammenfassung: Was macht Kapitel 4?
+## Kurz-Zusammenfassung:
 In Kapitel 4 wechselst du vom reinen Nutzen fertiger Images hin zum **eigenen Image-Bau per `Dockerfile`**:
 
 * **Bauplan & Build:** Du schreibst in ein `Dockerfile` als Text-Rezept, wie dein Image aufgebaut sein soll, und erzeugst daraus mit `docker build` (inkl. Build-Kontext, `-t` und `-f`) ein fertiges Image.
